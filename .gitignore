@@ -1,0 +1,20 @@
+# Large input files (PDFs, transcripts placed by user)
+data/input/*.pdf
+data/input/*.PDF
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+
+# Output images (regenerated from notebook)
+# progress.png is tracked for convenience
